@@ -26,7 +26,6 @@ public class Option1 {
 			System.out.println("You owe: $" + taxOwed);
 			
 		}
-		
 	}
 }
 
